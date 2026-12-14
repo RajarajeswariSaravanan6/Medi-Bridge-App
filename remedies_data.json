@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Turmeric (Manjal / Haldi)",
+    "category": "Spice",
+    "medicinal_qualities": ["Anti-inflammatory", "Antioxidant", "Antiseptic"],
+    "helps_with": ["Joint pain", "Sore throat", "Minor wounds", "Immunity"],
+    "how_to_use": "Mix 1/2 teaspoon in warm milk with a pinch of black pepper.",
+    "precautions": "Avoid excessive amounts if you have gallbladder issues or take blood thinners."
+  },
+  {
+    "id": 2,
+    "name": "Tulsi (Holy Basil)",
+    "category": "Herb",
+    "medicinal_qualities": ["Antimicrobial", "Adaptogenic", "Expectorant"],
+    "helps_with": ["Cold and cough", "Stress relief", "Mild fever"],
+    "how_to_use": "Boil 5-6 fresh leaves in water for 5 minutes and drink as herbal tea.",
+    "precautions": "Consult a doctor if pregnant or taking diabetes medication."
+  },
+  {
+    "id": 3,
+    "name": "Pomegranate (Mathulai)",
+    "category": "Fruit",
+    "medicinal_qualities": ["Rich in Iron", "Polyphenol-rich", "Cardioprotective"],
+    "helps_with": ["Low hemoglobin", "Digestion", "Heart health"],
+    "how_to_use": "Eat fresh seeds or drink fresh unsweetened juice.",
+    "precautions": "May interact with certain blood pressure medications."
+  }
+]
